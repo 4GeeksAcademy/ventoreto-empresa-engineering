@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TrackFlow - Soluciones de última milla y gestión de almacenes para ecommerce en Estados Unidos y España">
+    <meta name="keywords" content="logística, almacenes, última milla, e-commerce, gestión de inventario">
+    <meta name="author" content="TrackFlow">
+    <title>TrackFlow - Gestión Logística de Clase Mundial | Última Milla y Almacenes</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e40af 0%, #0369a1 100%);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-4px);
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "TrackFlow",
+        "url": "https://trackflow.com",
+        "logo": "https://trackflow.com/logo.png",
+        "description": "Soluciones de última milla y gestión de almacenes para empresas de e-commerce",
+        "foundingDate": "2009",
+        "foundingLocation": {
+            "@type": "Place",
+            "name": "Los Ángeles, California"
+        },
+        "address": [
+            {
+                "@type": "PostalAddress",
+                "addressLocality": "Los Ángeles",
+                "addressRegion": "CA",
+                "addressCountry": "US"
+            },
+            {
+                "@type": "PostalAddress",
+                "addressLocality": "Zaragoza",
+                "addressCountry": "ES"
+            }
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Customer Support",
+            "email": "contacto@trackflow.com",
+            "telephone": "+1-555-TRACK-FLOW"
+        },
+        "sameAs": [
+            "https://www.linkedin.com/company/trackflow",
+            "https://twitter.com/trackflow"
+        ]
+    }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-bold text-blue-600">🚚 TrackFlow</span>
+            </div>
+            
+            <ul class="hidden md:flex space-x-8 items-center">
+                <li><a href="#features" class="text-gray-700 hover:text-blue-600 transition">Características</a></li>
+                <li><a href="#benefits" class="text-gray-700 hover:text-blue-600 transition">Beneficios</a></li>
+                <li><a href="#why-us" class="text-gray-700 hover:text-blue-600 transition">¿Por qué nosotros?</a></li>
+                <li><a href="application.html" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition" role="button">Aplicar ahora</a></li>
+            </ul>
+            
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden p-2" id="mobile-menu-btn" aria-label="Abrir menú móvil" aria-expanded="false">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <ul class="container mx-auto px-4 py-4 space-y-3">
+                <li><a href="#features" class="block text-gray-700 hover:text-blue-600">Características</a></li>
+                <li><a href="#benefits" class="block text-gray-700 hover:text-blue-600">Beneficios</a></li>
+                <li><a href="#why-us" class="block text-gray-700 hover:text-blue-600">¿Por qué nosotros?</a></li>
+                <li><a href="application.html" class="block bg-blue-600 text-white px-4 py-2 rounded-lg text-center">Aplicar ahora</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-gradient text-white py-20 md:py-32">
+            <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+                        Logística de Clase Mundial para Tu E-commerce
+                    </h1>
+                    <p class="text-lg md:text-xl text-blue-100">
+                        Desde 2009, TrackFlow gestiona la última milla y almacenes para las marcas que quieren crecer sin preocuparse por la logística.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="application.html" class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition text-center" role="button">
+                            Únete a TrackFlow
+                        </a>
+                        <a href="#why-us" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition text-center" role="button">
+                            Conoce más
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="bg-blue-500 rounded-lg p-8 aspect-square flex items-center justify-center">
+                        <div class="text-center">
+                            <div class="text-6xl mb-4">📦</div>
+                            <p class="text-blue-100">Sistema integral de logística</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-20 md:py-28">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Nuestras Características Principales</h2>
+                <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+                    TrackFlow ofrece soluciones integrales para cada fase de tu operación logística.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Feature 1 -->
+                    <article class="feature-card bg-white rounded-lg shadow-lg p-8 border-t-4 border-blue-600">
+                        <div class="text-4xl mb-4">🏭</div>
+                        <h3 class="text-xl font-bold mb-3">Gestión de Almacenes Unificada</h3>
+                        <p class="text-gray-600">
+                            Visibilidad en tiempo real del inventario en nuestros almacenes de Los Ángeles y Zaragoza. Un solo sistema, dos operaciones coordinadas.
+                        </p>
+                    </article>
+                    
+                    <!-- Feature 2 -->
+                    <article class="feature-card bg-white rounded-lg shadow-lg p-8 border-t-4 border-green-600">
+                        <div class="text-4xl mb-4">🚗</div>
+                        <h3 class="text-xl font-bold mb-3">Última Milla Inteligente</h3>
+                        <p class="text-gray-600">
+                            Acceso a 8 transportistas en dos países. Algoritmo inteligente que elige el mejor transportista según destino, peso y urgencia.
+                        </p>
+                    </article>
+                    
+                    <!-- Feature 3 -->
+                    <article class="feature-card bg-white rounded-lg shadow-lg p-8 border-t-4 border-purple-600">
+                        <div class="text-4xl mb-4">🔄</div>
+                        <h3 class="text-xl font-bold mb-3">Logística Inversa Automatizada</h3>
+                        <p class="text-gray-600">
+                            Devoluciones sin fricción: aprobación automática, recogida programada y análisis de patrones de devoluciones.
+                        </p>
+                    </article>
+                    
+                    <!-- Feature 4 -->
+                    <article class="feature-card bg-white rounded-lg shadow-lg p-8 border-t-4 border-yellow-600">
+                        <div class="text-4xl mb-4">📱</div>
+                        <h3 class="text-xl font-bold mb-3">Seguimiento en Tiempo Real</h3>
+                        <p class="text-gray-600">
+                            Tu cliente sabe dónde está su paquete en cada momento. Portal unificado para seguimiento de cualquier transportista.
+                        </p>
+                    </article>
+                    
+                    <!-- Feature 5 -->
+                    <article class="feature-card bg-white rounded-lg shadow-lg p-8 border-t-4 border-red-600">
+                        <div class="text-4xl mb-4">📊</div>
+                        <h3 class="text-xl font-bold mb-3">Dashboards Inteligentes</h3>
+                        <p class="text-gray-600">
+                            Métricas en tiempo real de operaciones, rendimiento de transportistas, tasas de devolución y análisis por cliente.
+                        </p>
+                    </article>
+                    
+                    <!-- Feature 6 -->
+                    <article class="feature-card bg-white rounded-lg shadow-lg p-8 border-t-4 border-indigo-600">
+                        <div class="text-4xl mb-4">🌐</div>
+                        <h3 class="text-xl font-bold mb-3">Operación Transfronteriza</h3>
+                        <p class="text-gray-600">
+                            Dos países, dos idiomas, dos marcos legales. Nosotros manejamos la complejidad para que tú solo crezcas.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section id="benefits" class="py-20 md:py-28 bg-gradient-to-r from-blue-50 to-indigo-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Beneficios Clave para Tu Negocio</h2>
+                <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+                    Descubre cómo TrackFlow transforma tu operación logística.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <!-- Benefit 1 -->
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-blue-600 text-white">
+                                <span class="text-xl">✓</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Reduce Costos Operativos</h3>
+                            <p class="text-gray-600">
+                                Con nuestra selección inteligente de transportistas y optimización de rutas, ahorras hasta un 20% en costos de envío.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Benefit 2 -->
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-green-600 text-white">
+                                <span class="text-xl">✓</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Mejora la Experiencia del Cliente</h3>
+                            <p class="text-gray-600">
+                                Entregas más rápidas y fiables. Tu cliente nunca pierde el seguimiento de su pedido.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Benefit 3 -->
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-purple-600 text-white">
+                                <span class="text-xl">✓</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Escala sin Fricción</h3>
+                            <p class="text-gray-600">
+                                Independientemente de si creces a 100 o 10,000 pedidos diarios, nuestra infraestructura crece contigo.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Benefit 4 -->
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-yellow-600 text-white">
+                                <span class="text-xl">✓</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Datos Precisos y Accionables</h3>
+                            <p class="text-gray-600">
+                                Toma decisiones basadas en métricas reales, no en hojas de cálculo desactualizadas.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Us Section -->
+        <section id="why-us" class="py-20 md:py-28">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">¿Por Qué Elegir TrackFlow?</h2>
+                <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+                    Más de 15 años de experiencia en logística de e-commerce a escala.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <div class="border-l-4 border-blue-600 pl-6 py-2">
+                            <h3 class="text-xl font-semibold mb-2">130+ Empleados en Dos Países</h3>
+                            <p class="text-gray-600">Equipo experimentado en Estados Unidos y España, disponible 24/7 para soportar tu operación.</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-green-600 pl-6 py-2">
+                            <h3 class="text-xl font-semibold mb-2">9M+ Euros de Facturación Anual</h3>
+                            <p class="text-gray-600">Empresa rentable y estable con inversión continua en tecnología y mejora operativa.</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-purple-600 pl-6 py-2">
+                            <h3 class="text-xl font-semibold mb-2">8 Transportistas Integrados</h3>
+                            <p class="text-gray-600">Red amplia en dos países: UPS, FedEx, DHL, MRW, SEUR y transportistas locales.</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-indigo-600 pl-6 py-2">
+                            <h3 class="text-xl font-semibold mb-2">Tecnología IA de Vanguardia</h3>
+                            <p class="text-gray-600">Algoritmos inteligentes para optimizar rutas, detectar fraudes y automatizar decisiones.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-xl p-10">
+                        <h3 class="text-2xl font-bold mb-8 text-center">Nuestros Números</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-blue-600">2009</div>
+                                <p class="text-gray-600">Año de Fundación</p>
+                            </div>
+                            
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-green-600">2</div>
+                                <p class="text-gray-600">Países de Operación</p>
+                            </div>
+                            
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-purple-600">70+</div>
+                                <p class="text-gray-600">Operarios en Almacenes</p>
+                            </div>
+                            
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-yellow-600">25%</div>
+                                <p class="text-gray-600">Volumen de Devoluciones Gestionadas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="py-20 md:py-28 bg-gray-100">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Cómo Funciona TrackFlow</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <!-- Step 1 -->
+                    <div class="text-center">
+                        <div class="bg-blue-600 text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 text-2xl font-bold">1</div>
+                        <h3 class="font-semibold text-lg mb-2">Recepción de Pedidos</h3>
+                        <p class="text-gray-600 text-sm">Tu cliente compra. El pedido llega a nuestro sistema automáticamente.</p>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="text-center">
+                        <div class="bg-green-600 text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 text-2xl font-bold">2</div>
+                        <h3 class="font-semibold text-lg mb-2">Preparación en Almacén</h3>
+                        <p class="text-gray-600 text-sm">Nuestro equipo prepara, verifica y empaqueta con calidad.</p>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="text-center">
+                        <div class="bg-purple-600 text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 text-2xl font-bold">3</div>
+                        <h3 class="font-semibold text-lg mb-2">Selección de Transportista</h3>
+                        <p class="text-gray-600 text-sm">Nuestro algoritmo elige el mejor transportista según ruta y urgencia.</p>
+                    </div>
+                    
+                    <!-- Step 4 -->
+                    <div class="text-center">
+                        <div class="bg-yellow-600 text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 text-2xl font-bold">4</div>
+                        <h3 class="font-semibold text-lg mb-2">Seguimiento y Entrega</h3>
+                        <p class="text-gray-600 text-sm">Tu cliente recibe su pedido y puede rastrear en tiempo real.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-20 md:py-28 hero-gradient text-white text-center">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">¿Listo para Transformar Tu Logística?</h2>
+                <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+                    Únete a cientos de marcas de e-commerce que confían en TrackFlow para gestionar su última milla.
+                </p>
+                <a href="application.html" class="cta-button inline-block bg-white text-blue-600 px-10 py-4 rounded-lg font-bold text-lg hover:bg-blue-50 transition">
+                    Envía tu Solicitud Ahora
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-16">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <!-- Company Info -->
+            <article>
+                <h3 class="text-white text-lg font-bold mb-4">TrackFlow</h3>
+                <p class="text-sm mb-4">
+                    La solución logística completa para tu e-commerce. Desde 2009, gestionamos última milla y almacenes en dos países.
+                </p>
+                <p class="text-sm text-gray-400">
+                    © 2024 TrackFlow. Todos los derechos reservados.
+                </p>
+            </article>
+            
+            <!-- Quick Links -->
+            <nav>
+                <h3 class="text-white font-bold mb-4">Enlaces Rápidos</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#features" class="hover:text-blue-400 transition">Características</a></li>
+                    <li><a href="#benefits" class="hover:text-blue-400 transition">Beneficios</a></li>
+                    <li><a href="#why-us" class="hover:text-blue-400 transition">¿Por qué nosotros?</a></li>
+                    <li><a href="application.html" class="hover:text-blue-400 transition">Aplicar</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Contact Info -->
+            <article>
+                <h3 class="text-white font-bold mb-4">Contacto</h3>
+                <ul class="space-y-3 text-sm">
+                    <li>
+                        <strong>Email:</strong><br>
+                        <a href="mailto:contacto@trackflow.com" class="hover:text-blue-400 transition">contacto@trackflow.com</a>
+                    </li>
+                    <li>
+                        <strong>Teléfono:</strong><br>
+                        <a href="tel:+1-555-8249" class="hover:text-blue-400 transition">+1-555-TRACK-FLOW</a>
+                    </li>
+                    <li>
+                        <strong>Los Ángeles, CA</strong><br>
+                        Estados Unidos
+                    </li>
+                </ul>
+            </article>
+            
+            <!-- Locations -->
+            <article>
+                <h3 class="text-white font-bold mb-4">Oficinas</h3>
+                <ul class="space-y-4 text-sm">
+                    <li>
+                        <strong>Los Ángeles</strong><br>
+                        Estados Unidos<br>
+                        <span class="text-gray-500">Almacén Principal</span>
+                    </li>
+                    <li>
+                        <strong>Zaragoza</strong><br>
+                        España<br>
+                        <span class="text-gray-500">Tech & Almacén</span>
+                    </li>
+                </ul>
+            </article>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="border-t border-gray-800 pt-8 mt-8">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+                <p>&copy; 2024 TrackFlow. Todos los derechos reservados.</p>
+                <ul class="flex gap-6 mt-4 md:mt-0">
+                    <li><a href="#" class="hover:text-blue-400 transition">Privacidad</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Términos</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        if (mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+                this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') === 'false' ? 'true' : 'false');
+            });
+        }
+        
+        // Close menu when a link is clicked
+        const mobileMenuLinks = document.querySelectorAll('#mobile-menu a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                mobileMenu.classList.add('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+    </script>
+</body>
+</html>
